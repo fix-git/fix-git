@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" role="img">
+<defs></defs>
+<style>text{font-family:'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', monospace}</style>
+
+<text x="4" y="30" font-size="15" font-weight="600" fill="#e6edf3" letter-spacing="4">CONTACT</text>
+<text x="996" y="30" text-anchor="end" font-size="20" font-weight="600" fill="#e6edf3">التواصل</text>
+<rect x="0" y="46" width="1000" height="1" fill="#30363d"/>
+<rect x="0" y="45" width="56" height="3" rx="1.5" fill="#e6edf3"/>
+</svg>

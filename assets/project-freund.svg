@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img">
+<defs></defs>
+<style>text{font-family:'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', monospace}</style>
+
+<rect x=".5" y=".5" width="399" height="239" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="28" y="56" font-size="26" font-weight="700" fill="#e6edf3">Freund</text>
+
+<text x="28" y="86" font-size="13" fill="#6e7681" letter-spacing="2">SUB-BOTS MANAGER</text>
+<rect x="28" y="102" width="344" height="1" fill="#30363d"/>
+<text x="28" y="132" font-size="14" fill="#8b949e">Next.js panel to install sub-bots.</text>
+<text x="372" y="158" text-anchor="end" font-size="14" fill="#8b949e">واجهة لتثبيت وإدارة البوتات الفرعية</text>
+<rect x="28" y="182" width="75" height="26" rx="13" fill="none" stroke="#30363d"/><text x="65.5" y="199" text-anchor="middle" font-size="12" fill="#8b949e">Next.js</text><rect x="111" y="182" width="68" height="26" rx="13" fill="none" stroke="#30363d"/><text x="145.0" y="199" text-anchor="middle" font-size="12" fill="#8b949e">Vercel</text><rect x="187" y="182" width="83" height="26" rx="13" fill="none" stroke="#30363d"/><text x="228.5" y="199" text-anchor="middle" font-size="12" fill="#8b949e">WhatsApp</text>
+<path d="M350 206 L362 206 M357 201 L362 206 L357 211" stroke="#e6edf3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

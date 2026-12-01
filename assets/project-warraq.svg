@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img">
+<defs></defs>
+<style>text{font-family:'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', monospace}</style>
+
+<rect x=".5" y=".5" width="399" height="239" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="28" y="56" font-size="26" font-weight="700" fill="#e6edf3">Warraq</text>
+<text x="372" y="56" text-anchor="end" font-size="22" font-weight="600" fill="#8b949e">وَرَّاق</text>
+<text x="28" y="86" font-size="13" fill="#6e7681" letter-spacing="2">AI PAGE BUILDER</text>
+<rect x="28" y="102" width="344" height="1" fill="#30363d"/>
+<text x="28" y="132" font-size="14" fill="#8b949e">Describe a page, get it generated.</text>
+<text x="372" y="158" text-anchor="end" font-size="14" fill="#8b949e">صف الصفحة وتُنشأ لك بالذكاء الاصطناعي</text>
+<rect x="28" y="182" width="53" height="26" rx="13" fill="none" stroke="#30363d"/><text x="54.5" y="199" text-anchor="middle" font-size="12" fill="#8b949e">HTML</text><rect x="89" y="182" width="68" height="26" rx="13" fill="none" stroke="#30363d"/><text x="123.0" y="199" text-anchor="middle" font-size="12" fill="#8b949e">AI API</text>
+<path d="M350 206 L362 206 M357 201 L362 206 L357 211" stroke="#e6edf3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

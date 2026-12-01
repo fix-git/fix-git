@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img">
+<defs></defs>
+<style>text{font-family:'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', monospace}</style>
+<rect x="16.5" y="4" width="118" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="38.5" cy="26.0" r="3" fill="#8b949e"/>
+<text x="52.5" y="31.0" font-size="15" fill="#e6edf3">Next.js</text>
+<rect x="146.5" y="4" width="101" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="168.5" cy="26.0" r="3" fill="#8b949e"/>
+<text x="182.5" y="31.0" font-size="15" fill="#e6edf3">React</text>
+<rect x="259.5" y="4" width="118" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="281.5" cy="26.0" r="3" fill="#8b949e"/>
+<text x="295.5" y="31.0" font-size="15" fill="#e6edf3">Node.js</text>
+<rect x="389.5" y="4" width="144" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="411.5" cy="26.0" r="3" fill="#8b949e"/>
+<text x="425.5" y="31.0" font-size="15" fill="#e6edf3">JavaScript</text>
+<rect x="545.5" y="4" width="144" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="567.5" cy="26.0" r="3" fill="#8b949e"/>
+<text x="581.5" y="31.0" font-size="15" fill="#e6edf3">HTML / CSS</text>
+<rect x="701.5" y="4" width="161" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="723.5" cy="26.0" r="3" fill="#8b949e"/>
+<text x="737.5" y="31.0" font-size="15" fill="#e6edf3">Git &amp; GitHub</text>
+<rect x="874.5" y="4" width="109" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="896.5" cy="26.0" r="3" fill="#8b949e"/>
+<text x="910.5" y="31.0" font-size="15" fill="#e6edf3">Vercel</text>
+<rect x="126.5" y="60" width="169" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="148.5" cy="82.0" r="3" fill="#8b949e"/>
+<text x="162.5" y="87.0" font-size="15" fill="#e6edf3">WhatsApp Bots</text>
+<rect x="307.5" y="60" width="178" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="329.5" cy="82.0" r="3" fill="#8b949e"/>
+<text x="343.5" y="87.0" font-size="15" fill="#e6edf3">AI Integration</text>
+<rect x="497.5" y="60" width="212" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="519.5" cy="82.0" r="3" fill="#8b949e"/>
+<text x="533.5" y="87.0" font-size="15" fill="#e6edf3">Prompt Engineering</text>
+<rect x="721.5" y="60" width="152" height="44" rx="22.0" fill="#161b22" stroke="#30363d"/>
+<circle cx="743.5" cy="82.0" r="3" fill="#8b949e"/>
+<text x="757.5" y="87.0" font-size="15" fill="#e6edf3">Vibe Coding</text>
+</svg>

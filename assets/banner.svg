@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img">
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#21262d"/></pattern>
+<linearGradient id="sweep" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#e6edf3" stop-opacity="0"/><stop offset=".5" stop-color="#e6edf3" stop-opacity=".95"/><stop offset="1" stop-color="#e6edf3" stop-opacity="0"/></linearGradient>
+<clipPath id="lineclip"><rect x="380" y="246" width="440" height="2"/></clipPath>
+<radialGradient id="glow" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#1c2330"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+@keyframes run{0%{transform:translateX(380px)}100%{transform:translateX(700px)}}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+.sw{animation:run 3.2s ease-in-out infinite alternate}
+.dot{animation:pulse 2.4s ease-in-out infinite}
+.dot2{animation:pulse 2.4s ease-in-out .8s infinite}
+.dot3{animation:pulse 2.4s ease-in-out 1.6s infinite}
+</style>
+
+<rect width="1200" height="320" rx="14" fill="#0d1117"/>
+<rect width="1200" height="320" rx="14" fill="url(#dots)"/>
+<rect width="1200" height="320" rx="14" fill="url(#glow)"/>
+<rect x=".5" y=".5" width="1199" height="319" rx="14" fill="none" stroke="#30363d"/>
+<text x="585" y="162" text-anchor="end" font-size="104" font-weight="700" fill="#e6edf3" letter-spacing="-2">Fix</text>
+<rect x="600" y="84" width="1.5" height="96" fill="#30363d"/>
+<text x="616" y="162" text-anchor="start" font-size="96" font-weight="700" fill="#e6edf3">فكيس</text>
+<text x="600" y="224" text-anchor="middle" font-size="19" fill="#8b949e" letter-spacing="5">PROMPT ENGINEER  &amp;  VIBE CODER</text>
+<rect x="380" y="246" width="440" height="2" fill="#30363d"/>
+<g clip-path="url(#lineclip)"><rect class="sw" x="0" y="246" width="120" height="2" fill="url(#sweep)"/></g>
+<circle class="dot" cx="586" cy="282" r="2.5" fill="#8b949e"/>
+<circle class="dot2" cx="600" cy="282" r="2.5" fill="#8b949e"/>
+<circle class="dot3" cx="614" cy="282" r="2.5" fill="#8b949e"/>
+
+</svg>
