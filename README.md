@@ -50,9 +50,9 @@
 <p align="center"><img src="assets/h-contact.svg" width="100%" alt="Contact | التواصل" /></p>
 
 <p align="center">
-  <a href="https://wa.me/YOUR_NUMBER"><img src="assets/contact-whatsapp.svg" height="48" alt="WhatsApp" /></a>
-  <a href="https://t.me/YOUR_USERNAME"><img src="assets/contact-telegram.svg" height="48" alt="Telegram" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="assets/contact-email.svg" height="48" alt="Email" /></a>
+  <a href="https://wa.me/qr/ZZ2WIYHZEKXYM1"><img src="assets/contact-whatsapp.svg" height="48" alt="WhatsApp" /></a>
+  <a href="https://t.me/Y1_F1"><img src="assets/contact-telegram.svg" height="48" alt="Telegram" /></a>
+  <a href="bmg.fix@gmail.com"><img src="assets/contact-email.svg" height="48" alt="Email" /></a>
   <a href="https://github.com/fix-git"><img src="assets/contact-github.svg" height="48" alt="GitHub" /></a>
 </p>
 
