@@ -52,7 +52,7 @@
 <p align="center">
   <a href="https://wa.me/qr/ZZ2WIYHZEKXYM1"><img src="assets/contact-whatsapp.svg" height="48" alt="WhatsApp" /></a>
   <a href="https://t.me/Y1_F1"><img src="assets/contact-telegram.svg" height="48" alt="Telegram" /></a>
-  <a href="bmg.fix@gmail.com"><img src="assets/contact-email.svg" height="48" alt="Email" /></a>
+  <a href="mailto:bmg.fix@gmail.com"><img src="assets/contact-email.svg" height="48" alt="Email" /></a>
   <a href="https://github.com/fix-git"><img src="assets/contact-github.svg" height="48" alt="GitHub" /></a>
 </p>
 
