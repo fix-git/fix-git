@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img">
+<title>FIX — Web development and prompt engineering</title>
+<defs>
+<linearGradient id="ink"><stop stop-color="#090e1c"/><stop offset="1" stop-color="#1a183a"/></linearGradient>
+<linearGradient id="wave" x2="1" y2=".45"><stop stop-color="#61fada"/><stop offset=".52" stop-color="#70bfff"/><stop offset="1" stop-color="#c9a0ff"/></linearGradient>
+<pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#989ee4" opacity=".27"/></pattern>
+</defs>
+<rect width="1080" height="300" rx="22" fill="url(#ink)"/>
+<rect x="480" width="590" height="294" fill="url(#dot)"/>
+<g transform="translate(74 65) skewX(-10)" fill="#f3f7ff">
+<path d="M0 116V0H105V25H30V48H92V73H30V116ZM120 0H151V116H120ZM163 0H200L227 36L254 0H291L246 57L292 116H254L227 79L199 116H162L208 57Z"/>
+<path fill="#64f9d4" d="M307 91H372V116H307Z"/>
+</g>
+<text x="54" y="237" fill="#d5dcf2" font-family="Arial,sans-serif" font-size="24" letter-spacing="1">Web Developer &amp; Prompt Engineer</text>
+<g transform="translate(79 15) scale(.9)" fill="none" stroke="url(#wave)" stroke-width="1.6">
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(0.00 39.00) rotate(18.65 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(5.03 38.79) rotate(20.45 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(10.01 38.14) rotate(22.02 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(14.87 37.08) rotate(23.35 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(19.57 35.61) rotate(24.42 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(24.06 33.75) rotate(25.22 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(28.28 31.51) rotate(25.74 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(32.19 28.93) rotate(25.98 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(35.74 26.03) rotate(25.94 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(38.90 22.84) rotate(25.61 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(41.64 19.41) rotate(24.99 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(43.91 15.75) rotate(24.10 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(45.70 11.93) rotate(22.95 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(46.99 7.97) rotate(21.54 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(47.76 3.92) rotate(19.90 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(48.00 -0.16) rotate(18.04 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(47.71 -4.25) rotate(15.97 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(46.90 -8.29) rotate(13.74 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(45.58 -12.24) rotate(11.35 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(43.75 -16.05) rotate(8.83 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(41.43 -19.69) rotate(6.22 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(38.67 -23.11) rotate(3.54 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(35.47 -26.27) rotate(0.82 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(31.89 -29.15) rotate(-1.91 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(27.95 -31.71) rotate(-4.61 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(23.71 -33.91) rotate(-7.27 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(19.20 -35.74) rotate(-9.85 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(14.49 -37.18) rotate(-12.31 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(9.61 -38.21) rotate(-14.65 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(4.63 -38.82) rotate(-16.82 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-0.40 -39.00) rotate(-18.80 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-5.43 -38.75) rotate(-20.58 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-10.40 -38.07) rotate(-22.13 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-15.25 -36.98) rotate(-23.44 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-19.94 -35.48) rotate(-24.49 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-24.41 -33.58) rotate(-25.27 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-28.60 -31.32) rotate(-25.77 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-32.49 -28.71) rotate(-25.99 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-36.01 -25.79) rotate(-25.92 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-39.14 -22.58) rotate(-25.57 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-41.84 -19.12) rotate(-24.93 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-44.07 -15.45) rotate(-24.02 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-45.82 -11.61) rotate(-22.85 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-47.07 -7.65) rotate(-21.42 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-47.80 -3.60) rotate(-19.76 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-48.00 0.49) rotate(-17.88 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-47.67 4.58) rotate(-15.80 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-46.82 8.61) rotate(-13.55 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-45.45 12.55) rotate(-11.15 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-43.58 16.35) rotate(-8.63 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-41.23 19.97) rotate(-6.01 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-38.43 23.37) rotate(-3.32 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-35.20 26.52) rotate(-0.60 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-31.58 29.37) rotate(2.12 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-27.62 31.89) rotate(4.83 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-23.36 34.07) rotate(7.48 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-18.83 35.87) rotate(10.05 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-14.10 37.28) rotate(12.51 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-9.22 38.27) rotate(14.83 790 150)"/>
+<ellipse cx="790" cy="150" rx="214" ry="66" transform="translate(-4.23 38.85) rotate(16.98 790 150)"/>
+</g></svg>
